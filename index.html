@@ -62,6 +62,14 @@ input,select{width:100%;padding:14px 16px;border:1px solid #e5cfd6;border-radius
 #bar a,#bar button{background:none;border:0;color:#fff;text-decoration:none;font-family:Jost,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;text-align:center}
 #bar .ico{display:block;font-size:20px;margin-bottom:3px}
 footer{padding:30px 0 10px;color:#999;font-size:14px}
+.couple{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0}
+.person{background:#fff;border:1px solid #f0dde2;border-radius:22px;overflow:hidden;box-shadow:0 14px 40px rgba(6,57,43,.08)}
+.person img{width:100%;height:320px;object-fit:cover;object-position:top;display:block}
+.person .info{padding:22px 14px 26px}
+.person .role{letter-spacing:.3em;font-size:12px;text-transform:uppercase;color:var(--gold)}
+.person h3{font-family:"Great Vibes",cursive;font-weight:400;font-size:38px;color:var(--emerald);margin:8px 0;line-height:1.15}
+.person p{font-family:"Cormorant Garamond",serif;font-size:19px;line-height:1.55;color:#555}
+@media(max-width:560px){.couple{grid-template-columns:1fr}.person img{height:380px}}
 </style>
 </head>
 <body>
@@ -82,14 +90,33 @@ footer{padding:30px 0 10px;color:#999;font-size:14px}
     <h2 class="script">Ayisha Marwa P</h2>
     <div class="amp2">&amp;</div>
     <h2 class="script">Muhammed Shahabas</h2>
-    <p class="lead">With hearts full of joy, we warmly invite you and your family to celebrate the wedding of our beloved children, and to make the day complete with your presence and blessings.</p>
-    <p class="hosts">Basheer P &amp; Sameera P N</p>
+    <p class="lead">In the name of Allah. Our daughter <b>Ayisha Marwa</b> is getting married. With hearts full of joy, we warmly invite you and your family to our home on the wedding day, and to make the day complete with your presence and blessings.</p>
+    <p class="hosts">Sameera P N, Shahsad &amp; Wahid Imad<br>Puliyullathil, Kallad</p>
+  </section>
+
+  <section class="couple">
+    <div class="person">
+      <img src="bride.jpg" alt="Ayisha Marwa, the bride">
+      <div class="info">
+        <div class="role">The Bride</div>
+        <h3>Ayisha Marwa</h3>
+        <p>Daughter of Basheer Puliyullathil</p>
+      </div>
+    </div>
+    <div class="person">
+      <img src="groom.jpg" alt="Muhammed Shahabas, the groom">
+      <div class="info">
+        <div class="role">The Groom</div>
+        <h3>Muhammed Shahabas</h3>
+        <p>Son of Ismail &amp; Seenath<br>Thazhe Kuttikkattil, Thiruvallur</p>
+      </div>
+    </div>
   </section>
 
   <section class="card">
     <h3>Save the date</h3>
     <div class="big">Sunday, 10 January 2027</div>
-    <p class="lead" style="margin:8px auto">After 11:00 AM</p>
+    <p class="lead" style="margin:8px auto">2 Rajab 1448 · After 11:00 AM</p>
     <div class="count">
       <div><b id="d">--</b><span>Days</span></div>
       <div><b id="h">--</b><span>Hours</span></div>
@@ -131,6 +158,11 @@ footer{padding:30px 0 10px;color:#999;font-size:14px}
     <h3>For directions or help</h3>
     <p class="hosts"><a href="tel:+919846731545" style="color:var(--emerald);text-decoration:none">+91 98467 31545</a><br>
     <a href="tel:+919645536678" style="color:var(--emerald);text-decoration:none">+91 96455 36678</a></p>
+  </section>
+
+  <section class="card">
+    <h3>With love &amp; regards</h3>
+    <p class="hosts">Puliyullathil Family &amp;<br>Nelliyott Family</p>
   </section>
 
   <footer>May your life together be filled with love, laughter and endless happiness.<br><span class="script" style="font-size:30px;color:var(--emerald)">Ayisha &amp; Shahabas</span></footer>
